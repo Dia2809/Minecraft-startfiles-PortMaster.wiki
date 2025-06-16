@@ -5,7 +5,22 @@
 
 This guide is aimed at those helping others troubleshoot issues with the Minecraft Port on PortMaster. It’s based on the most common and easily fixable problems we’ve seen.
 
+
+## 🤪 Stupidity Prevention Zone (a.k.a. "Did You Follow the Instrucions?")
+
+> **Before you ask for help...**
+> Take a deep breath. Ask yourself:
+> *"Did I actually follow the instructions, or did I YOLO it?"* 😅
+
+Ive made a beautiful, delicious, easy-to-follow **video tutorial** to help you install this port **without frying your brain**. Please watch it first.
+
+📺 **[👉 Click here to watch the installation video 👈](https://youtu.be/YUPjGGzSBJQ?si=X5PxTgrfTMDPbgCn)**
+
+If you still mess up **after** watching it, we’ll help. But if you didn’t watch it and ask something that’s literally shown... we will lovingly bonk you with a virtual stick. 🪵✨
+
 ---
+
+Let me know if you want it themed more seriously, more chaotic, or tailored for a specific audience!
 
 ## 🖥️ OS & Device Specific Notes
 
@@ -35,7 +50,7 @@ While Rocknix supports OpenGL3, **it often performs poorly on low-power devices*
 This one’s straightforward: the Java runtime is missing.
 👉 Tell them to download it from the [PortMaster-New/runtimes](https://github.com/PortsMaster/PortMaster-New/tree/main/runtimes) repo and place it in their `PortMaster/libs` folder.
 
-> **Note:** The PortMaster app *should* warn them about this. If they claim they didn’t get a warning, tell them to **update their port**.
+> **Note:** The Launcher *should* warn them about this. If they claim they didn’t get a warning, tell them to **update their port**.
 
 ---
 
