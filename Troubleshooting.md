@@ -18,10 +18,6 @@ Ive made a beautiful, delicious, easy-to-follow **video tutorial** to help you i
 
 If you still mess up **after** watching it, we’ll help. But if you didn’t watch it and ask something that’s literally shown... we will lovingly bonk you with a virtual stick. 🪵✨
 
----
-
-Let me know if you want it themed more seriously, more chaotic, or tailored for a specific audience!
-
 ## 🖥️ OS & Device Specific Notes
 
 ### ❌ Crossmix or "PACK" for Trimui Devices
